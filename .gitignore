@@ -1,0 +1,39 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Odoo runtime
+*.log
+filestore/
+*.pid
+
+# Config (kalau berisi password)
+odoo.conf
+.odoorc
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backup
+*.sql
+*.dump
+backup/
+
+# Build/dist
+build/
+dist/
+*.egg-info/
