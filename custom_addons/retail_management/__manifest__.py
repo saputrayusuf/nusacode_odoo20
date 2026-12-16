@@ -5,7 +5,10 @@
     'category': 'Sales',
     'license': 'LGPL-3',
     'depends': ['base'],
-    'data': [],
+    'data': [
+        'security/ir.access.csv',
+        'views/retail_order_view.xml',
+    ],
     'application': True,
     'installable': True,
 }

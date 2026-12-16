@@ -6,3 +6,7 @@ class RetailProduct(models.Model):
 
     name = fields.Char(string="Name", required=True)
     price = fields.Float(string="Price")
+
+    code = fields.Char(string="Code")
+
+    tag_ids = fields.Many2many('retail.tag', string='Tag')
