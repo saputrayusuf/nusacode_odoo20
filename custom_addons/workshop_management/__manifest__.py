@@ -8,7 +8,11 @@
     'depends': ['base'],
     'data': [
         'security/ir.access.csv',
+        'data/ir_sequence.xml',
         'views/workshop_customer_views.xml',
+        'views/workshop_product_views.xml',
+        'views/workshop_sale_views.xml',
+        'views/workshop_menus.xml',
     ],
     'installable': True,
     'application': True,

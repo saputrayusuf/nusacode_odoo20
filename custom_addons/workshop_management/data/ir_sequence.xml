@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="seq_workshop_sale" model="ir.sequence">
+        <field name="name">Cashier Transaction</field>
+        <field name="code">workshop.sale</field>
+        <field name="prefix">TRX/</field>
+        <field name="padding">4</field>
+    </record>
+</odoo>

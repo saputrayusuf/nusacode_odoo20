@@ -61,8 +61,4 @@
         <field name="res_model">workshop.customer</field>
         <field name="view_mode">list,form</field>
     </record>
-
-    <menuitem id="workshop_menu_root" name="BengkelKu" groups="base.group_user"/>
-    <menuitem id="workshop_customer_menu" name="Customers" parent="workshop_menu_root"
-              action="workshop_customer_action"/>
 </odoo>

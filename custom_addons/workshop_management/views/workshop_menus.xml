@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="workshop_menu_root" name="BengkelKu" groups="base.group_user"/>
+    <menuitem id="workshop_sale_menu" name="Cashier" parent="workshop_menu_root" action="workshop_sale_action" sequence="10"/>
+    <menuitem id="workshop_product_menu" name="Items" parent="workshop_menu_root" action="workshop_product_action" sequence="20"/>
+    <menuitem id="workshop_customer_menu" name="Customers" parent="workshop_menu_root" action="workshop_customer_action" sequence="30"/>
+</odoo>

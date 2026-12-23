@@ -1,2 +1,5 @@
 id,name,model_id,group_id/id,operation,domain
 access_workshop_customer_user,workshop.customer user,workshop.customer,base.group_user,crud,
+access_workshop_product_user,workshop.product user,workshop.product,base.group_user,crud,
+access_workshop_sale_user,workshop.sale user,workshop.sale,base.group_user,crud,
+access_workshop_sale_line_user,workshop.sale.line user,workshop.sale.line,base.group_user,crud,
