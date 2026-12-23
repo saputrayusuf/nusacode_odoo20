@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="workshop_customer_view_list" model="ir.ui.view">
+        <field name="name">workshop.customer.list</field>
+        <field name="model">workshop.customer</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="phone"/>
+                <field name="plate_number"/>
+                <field name="motorcycle_brand"/>
+                <field name="last_service_date"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="workshop_customer_view_form" model="ir.ui.view">
+        <field name="name">workshop.customer.form</field>
+        <field name="model">workshop.customer</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <widget name="web_ribbon" title="Archived" invisible="active"/>
+                    <field name="active" invisible="1"/>
+                    <group>
+                        <group string="Customer">
+                            <field name="name"/>
+                            <field name="phone"/>
+                            <field name="email" widget="email"/>
+                            <field name="address"/>
+                        </group>
+                        <group string="Motorcycle">
+                            <field name="plate_number"/>
+                            <field name="motorcycle_brand"/>
+                            <field name="last_service_date"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="workshop_customer_view_search" model="ir.ui.view">
+        <field name="name">workshop.customer.search</field>
+        <field name="model">workshop.customer</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="phone"/>
+                <field name="plate_number"/>
+                <filter name="archived" string="Archived" domain="[('active', '=', False)]"/>
+                <group>
+                    <filter name="group_brand" string="Motorcycle Brand" context="{'group_by': 'motorcycle_brand'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="workshop_customer_action" model="ir.actions.act_window">
+        <field name="name">Customers</field>
+        <field name="res_model">workshop.customer</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem id="workshop_menu_root" name="BengkelKu" groups="base.group_user"/>
+    <menuitem id="workshop_customer_menu" name="Customers" parent="workshop_menu_root"
+              action="workshop_customer_action"/>
+</odoo>

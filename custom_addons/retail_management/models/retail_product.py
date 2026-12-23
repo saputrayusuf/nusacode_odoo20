@@ -6,6 +6,8 @@ class RetailProduct(models.Model):
 
     name = fields.Char(string="Name", required=True)
     price = fields.Float(string="Price")
+    stock = fields.Float(string="Stock")
+    quantity = fields.Integer(string="Quantity")
 
     code = fields.Char(string="Code")
 
